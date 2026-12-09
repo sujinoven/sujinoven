@@ -59,6 +59,8 @@ I also completed a **Machine Learning Engineering internship at Flyrank AI**, ga
 | Repository | Focus |
 |------------|-------|
 | [PeoplePilot-AI](https://github.com/sujinoven/PeoplePilot-AI) | Agentic HR Assistant using LangGraph, RAG, custom tools, and LangSmith |
+| [PaperPilot](https://github.com/sujinoven/paper-pilot) | Local research-paper Q&A app: PDF ingestion, ChromaDB retrieval, hybrid reranking, Ollama generation, source citations, and evaluation scripts. |
+| [IncidentIQ](https://github.com/sujinoven/IncidentIQ) | Enterprise IT support copilot prototype with shared RAG and MCP tools across LangGraph, CrewAI, and Agno implementations. Includes a Streamlit interface and a documented framework evaluation on synthetic data. |
 | [Flyrank ML Internship](https://github.com/sujinoven/flyrank_internship) | ML-based content prioritization and predictive modeling |
 | [GenAI & Agentic AI](https://github.com/sujinoven/GenAI-Agentic-AI) | RAG, LLMs, tool calling, and AI agents |
 | [NLP Projects](https://github.com/sujinoven/NLP_Projects) | Sentiment analysis, summarization, and semantic search |
